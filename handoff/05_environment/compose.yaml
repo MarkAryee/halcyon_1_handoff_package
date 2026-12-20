@@ -1,0 +1,12 @@
+# Provided by Halcyon IT: database only. The delivery team adds the API service.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: kb
+      POSTGRES_PASSWORD: change-me-locally
+      POSTGRES_DB: kb
+    ports: ["5432:5432"]
+    volumes: ["kbdata:/var/lib/postgresql/data"]
+volumes:
+  kbdata:

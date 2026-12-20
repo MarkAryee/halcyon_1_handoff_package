@@ -1,0 +1,7 @@
+user_id,name,department,roles,notes
+ama,Ama Mensah,Operations,employee,Warehouse coordinator. Ordinary employee.
+kofi,Kofi Boateng,Finance,employee;manager;finance,Finance manager.
+efua,Efua Owusu,HR,employee;hr,HR officer.
+yaw,Yaw Darko,IT,employee;it;kb_admin,IT engineer. Also the knowledge-base administrator who uploads documents and reads logs.
+nana,Nana Addo-Quartey,Executive,employee;executive,Executive team member.
+esi,Esi Appiah,Operations,employee;manager,Operations shift manager.

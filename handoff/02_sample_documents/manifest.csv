@@ -1,0 +1,18 @@
+doc_code,title,filename,department,status,version,effective_date,visibility,allowed_roles,allowed_departments
+HR-001,Annual Leave Policy,HR-001_annual_leave_policy_v3.docx,HR,active,3.0,2024-01-01,all_employees,,
+HR-001-OLD,Annual Leave Policy (2022 edition),HR-001_annual_leave_policy_v2_2022.docx,HR,superseded,2.0,2022-01-01,all_employees,,
+HR-002,Remote and Hybrid Work Policy,HR-002_remote_hybrid_work_policy.pdf,HR,active,1.2,2024-03-01,all_employees,,
+HR-003,Disciplinary Procedure,HR-003_disciplinary_procedure.docx,HR,active,2.1,2023-09-01,restricted,hr;manager,
+HR-004,Executive Compensation Bands (Confidential),HR-004_executive_compensation_bands.pdf,HR,active,1.0,2025-01-01,restricted,hr;executive,
+HR-005,Staff Bonus Scheme 2026 (DRAFT),HR-005_bonus_scheme_2026_draft.docx,HR,draft,0.3,2026-01-01,all_employees,,
+FIN-001,Expense and Travel Policy,FIN-001_expense_travel_policy.pdf,Finance,active,4.0,2024-07-01,all_employees,,
+FIN-002,Procurement and Approval Thresholds,FIN-002_procurement_thresholds.docx,Finance,active,2.0,2024-02-01,restricted,finance;manager,
+IT-001,Acceptable Use and Information Security Policy,IT-001_acceptable_use_security.pdf,IT,active,5.0,2024-05-01,all_employees,,
+IT-002,Security Incident Response Runbook,IT-002_incident_response_runbook.docx,IT,active,3.2,2024-08-01,restricted,it,IT
+OPS-001,Warehouse Safety Manual,OPS-001_warehouse_safety_manual.pdf,Operations,active,6.0,2024-04-01,all_employees,,
+OPS-002,Q3 2025 Operations Report,OPS-002_q3_2025_operations_report.pdf,Operations,active,1.0,2025-10-15,restricted,executive,Operations
+EXE-001,Project Falcon Board Memo (Strictly Confidential),EXE-001_project_falcon_board_memo.pdf,Executive,active,1.0,2025-09-01,restricted,executive,
+GEN-001,Employee Handbook (Extract),GEN-001_employee_handbook_extract.txt,HR,active,7.0,2024-01-01,all_employees,,
+GEN-002,New Starter Checklist,GEN-002_new_starter_checklist.md,HR,active,2.0,2024-06-01,all_employees,,
+GEN-003,Employee Benefits Summary,GEN-003_benefits_summary.xlsx,HR,active,2025.1,2025-01-01,all_employees,,
+GEN-004,Welcome to Halcyon: Company Values,GEN-004_company_values_onboarding.pptx,HR,active,1.0,2024-06-01,all_employees,,
